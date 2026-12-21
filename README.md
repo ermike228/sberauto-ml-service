@@ -1,6 +1,6 @@
 # SberAuto session conversion predictor
 
-This project predicts whether a visitor will take a lead-related action during a SberAuto website session. Examples include clicking a phone number, opening a chat, and submitting a callback request. A positive prediction can represent a click alone. It does not imply a completed purchase.
+This project predicts whether a visitor will take a lead-related action during a SberAuto website session. Examples include clicking a phone number, opening a chat, and submitting a callback request. A positive prediction can represent a click alone. It does not imply a completed purchase. Write to ermike2018@gmail.com to get datasets.
 
 The project includes an [exploratory analysis notebook](sberauto_ml_service/eda_for_ml.ipynb), a scikit-learn training pipeline, a command-line predictor, and a FastAPI service for single and batch predictions.
 
